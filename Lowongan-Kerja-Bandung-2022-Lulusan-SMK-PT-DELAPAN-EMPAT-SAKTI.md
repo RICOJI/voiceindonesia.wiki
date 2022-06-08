@@ -38,4 +38,4 @@ Berorientasi pada proses & hasil
 Waktu Bekerja :
 
 Senin – Jum’at – Jam 08.00 s/d 17.00
-[Apply Lowongan Kerja Bandung 2022 Lulusan SMK](https://www.blogger.com/blog/post/edit/4662868376532314184/556453183506128410#)
+[Apply Lowongan Kerja Bandung 2022 Lulusan SMK](https://www.voiceindonesia.eu.org/2022/06/lowongan-kerja-bandung-2022-lulusan-smk.html)
